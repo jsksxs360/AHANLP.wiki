@@ -30,7 +30,7 @@ System.out.println(natureList);
 ```python
 List<Term> segResult = AHANLP.NLPSegment(content, true);
 System.out.println(AHANLP.getWordList(segResult));
-//[中国科学院计算技术研究所, 成庆, 教授, 正在, 教授, 自然语言处理, 课程]
+//[你好, 欢迎, 使用, AHANLP, 中文, 自然语言处理, 包]
 ```
 
 其他接口也是类似，只需要添加少数几个额外的参数，就可以满足大部分的日常处理需求。具体接口细节，请参见相应的文档：
