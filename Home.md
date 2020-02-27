@@ -10,7 +10,7 @@ AHANLP 几乎所有的功能都可以通过工具类 AHANLP 快捷调用。并�
 
 **分词**是最常见的 NLP 任务，在 AHANLP 中可以轻松地获取到分词后的词语和词性列表。
 
-```python
+```java
 String content = "你好，欢迎使用AHANLP中文自然语言处理包！";
 List<Term> segResult = AHANLP.NLPSegment(content);
 System.out.println(segResult);
@@ -27,7 +27,7 @@ System.out.println(natureList);
 
 如果要过滤标点符号等停用词，只需再带上第二个参数，并且设为 true 就可以了
 
-```python
+```java
 List<Term> segResult = AHANLP.NLPSegment(content, true);
 System.out.println(AHANLP.getWordList(segResult));
 //[你好, 欢迎, 使用, AHANLP, 中文, 自然语言处理, 包]
