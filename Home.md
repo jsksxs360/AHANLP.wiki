@@ -33,12 +33,6 @@ System.out.println(AHANLP.getWordList(segResult));
 
 其他接口也是类似，只需要添加少数几个额外的参数，就可以满足大部分的日常处理需求。具体接口细节，请参见相应的文档：
 
-- 分词类
-- 句法分析类
-- 摘要类
-- 语义类
-- 附加功能
-
 ### 安装指引
 
 最新版本 **ahanlp.jar** 和对应的基础数据包 **AHANLP_base**，点击[这里](https://github.com/jsksxs360/AHANLP/releases)下载。配置文件 **ahanlp.properties** 和 **hanlp.properties** 放入 classpath 即可，对于多数项目，只需放到 src 目录下，编译时 IDE 会自动将其复制到 classpath 中。
