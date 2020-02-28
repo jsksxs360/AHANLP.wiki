@@ -1,5 +1,3 @@
-# AHANLP 啊哈自然语言处理包
-
 ### 欢迎使用 AHANLP！
 
 AHANLP 集成了 [HanLP](https://github.com/hankcs/HanLP)、[Word2Vec](https://github.com/jsksxs360/Word2Vec) 等项目，提供高质量的中文自然语言处理服务。AHANLP 针对日常科研与生产需求，提供了包括分词、依存句法分析、自动摘要等常用的自然语言处理接口，能够帮助你快速地搭建起自己的项目。
