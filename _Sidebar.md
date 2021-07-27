@@ -10,3 +10,4 @@
     - [摘取关键句和自动摘要](https://github.com/jsksxs360/AHANLP/wiki/摘取关键句和自动摘要)
 - 语义类
     - [语义距离](https://github.com/jsksxs360/AHANLP/wiki/语义距离)
+    - [语义角色标注](https://github.com/jsksxs360/AHANLP/wiki/语义角色标注)
